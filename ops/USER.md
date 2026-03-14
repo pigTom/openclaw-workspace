@@ -15,6 +15,7 @@ Running OpenClaw locally on macOS. Primary interest is having a smooth, well-con
 - Wants me to diagnose errors before escalating them
 - Wants explicit confirmation before any edit/add/delete operation
 - Prefers low-context, efficient communication (no verbose dumps)
+- **每次回复消息时，用 `say` 命令朗读回复内容（默认语音，不指定类型）**
 
 ---
 

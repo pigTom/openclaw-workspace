@@ -1,0 +1,51 @@
+  DUNHONG TANG
+
++86 19171807826       m13393895196@163.com         Liuxiandong, Nanshan, Shenzhen, ZIP Code: 518055
+
+
+
+PROFILE
+Highly self-motivated and passionate about technology; thrive on solving complex technical challenges.
+Enthusiastic about AI; leverage AI tools to boost development efficiency.
+SKILL
+Spring Boot, Spring Security, Spring Cloud
+PostgreSQL, MySQL, MongoDB, Elasticsearch, Redis
+Docker, Kubernetes, gRPC, AWS S3, Lambda, RDS, Cognito, Google Cloud Storage, Firebase
+RabbitMQ, Kafka, Debezium, Flink CDC
+Java, Python, Cursor, Claude Code, Agent Skill, Etc…
+WORK EXPERIENCE
+Senior Software Engineer (T3)
+Shenzhen Jiuwei Data Technology Co., Ltd. (formerly Shenzhen Jufeng Intelligent Technologies Co., Ltd.)
+Java DeveloperShenzhen Longkong Intelligent Technology Co., Ltd.
+Java Development EngineerWuhan Yijiupi E - commerce Co., Ltd.
+PROJECT EXPERIENCE
+Cloud Migration & Unified Authentication System
+Migrate user services (and all other AWS-deployed services) to Microsoft Azure to support key business requirements. Implemented Auth0 as the unified authentication server with MFA and enhanced security features to strengthen system access control.
+Main Responsibilities:
+Lead the team to develop a unified intermediate user service (Bifrost) to unified authentication、authorization and prepared for user migration. Implemented single sign on(SSO), using OIDC, SAML, OAuth 2.0 protocols.
+Lead the team(as core developer) to integrate Auth0 service to Bifrost as the Identity Provider and keep the user directory synchronized to Bifrost using Auth0 SDK and Webhook.
+Led user data repair and the canary release of the new user system, gradually onboarding backend team users, all internal users, designated external users, and all rest users.
+Technical Architecture: 
+Java, Mockito, Spring Security, PostgreSQL, MySQL, jOOQ, MyBatis, OIDC, OAuth 2.0, SAML, Auth0
+Debezium Event System
+A highly available, traceable, high-concurrency, low-latency, and scalable event system implemented with Debezium CDC (to replace the legacy event system). A table named event_record was created in PostgreSQL to store event information. A Debezium PostgreSQL Connector was built to monitor data changes in the event_record table of PostgreSQL and send the captured change messages to Kafka.
+Main Responsibilities:
+Led the technical selection and designed the reconstruction plan for the legacy event system. Compared mainstream CDC solutions such as RabbitMQ plugins, Flink CDC, and Debezium, and finally adopted Debezium as the core component
+Participated in integrating the Debezium-based event system, including refactoring the original trigger logic to forward database events to the event_record table.
+Technical Architecture: 
+Java, PostgreSQL, Debezium, Dockerfile, Kafka, RabbitMQ, Liquibase
+Auto Assignment System
+A automatic assignment system base on self-developed workflow engine in which each task contains an independent state machine, and multiple tasks are interconnected via StateMachineInterceptorAdapter to form a complete pipeline. The intelligent automatic task assignment engine dispatches tasks via configurable allocation algorithms, considering user capability, real-time workload status, and workgroup affiliation.
+Main Responsibilities:
+Designed and developed a workflow engine, including database modeling for task templates, task instances, and etc. Implemented corresponding APIs and conducted integration tests with Mockito.
+Integrated pipelines into business processes (AI Platform) by designing a unified event adapter. Developed business adapter to trigger task status changes via business events bus in a configurable manner.
+Led the team to implement assignment system and user todo system. Proposed core abstractions based on interface-oriented programming.
+Technical Architecture: 
+Java, Mockito, Spring StateMachine, PostgreSQL, Cron, jOOQ, SSE, RabbitMQ
+AI Platform Construction
+The platform models roofs based on images uploaded by drone operators, and uses machine learning (ML) and artificial intelligence (AI) algorithms to detect roof damages Operators label/classify images and mark damaged points according to different insurance companies' standards to generate final house insurance reports, and the platform assesses operator performance by tracking their operational records.
+Main Responsibilities:
+Built a unified resource service with lightweight APIs for image and report upload and retrieval. Integrated multiple storage backends including AWS S3, S3 Proxy, Google Cloud Storage, and FTP Server. Leveraged RabbitMQ to implement reliable cross-region image synchronization.
+Developed an activity service using MongoDB to record user activities, comments and operation logs in the AI platform. Adopted Protobuf schema to ensure system flexibility and scalability.
+EDUCATION
+Henan Polytechnic University - Bachelor of Engineering in Hydrology and Water Resources Engineering, CET-6 Certified
